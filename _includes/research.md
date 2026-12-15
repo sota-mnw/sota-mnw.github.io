@@ -1,8 +1,8 @@
-Hello! I am a 2nd year PhD student in Social Science at Caltech. I was previously at UTokyo. I work on political economy.
+Hello! I am a 3rd year PhD student in Social Science at Caltech. I was previously at UTokyo. I work on political economy.
 
 ### Working Paper
 
-["Learning Before Crisis Bargaining"]({{ "/assets/files/GHM2604_lbcb.pdf" | relative_url }}) (with [Michael Gibilisco](https://michaelgibilisco.com/index.html) and [Alexander Hirsch](https://www.its.caltech.edu/~avhirsch/))
+["Learning Before Crisis Bargaining"]({{ "/assets/files/GHM2612_lbcb.pdf" | relative_url }}) (with [Michael Gibilisco](https://michaelgibilisco.com/index.html) and [Alexander Hirsch](https://www.its.caltech.edu/~avhirsch/))
 
 - Presentations: MPSA 2026 & APSA 2026
 
